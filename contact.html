@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>تواصل معنا — البنا للمقاولات</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f7f8;
+  --card:#fff;
+  --accent:#0b5ed7;
+  --muted:#6b7280;
+  --radius:12px;
+  --shadow:0 8px 24px rgba(13,17,25,0.08);
+  --transition:300ms cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Cairo',sans-serif;background:var(--bg);color:#0f172a;line-height:1.6}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(6px);border-bottom:1px solid rgba(15,23,42,0.04)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;position:relative}
+.logo{font-weight:700;font-size:20px}
+
+/* nav */
+nav ul{
+  display:flex;
+  flex-wrap: wrap; /* يسمح بالالتفاف إذا ضاقت الشاشة */
+  gap:10px;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+nav a{
+  text-decoration:none;
+  color:inherit;
+  font-weight:600;
+  padding:6px 10px; /* بادينج أصغر */
+  border-radius:8px;
+  transition:var(--transition);
+}
+nav a:hover{background:rgba(11,94,215,0.08);color:var(--accent);}
+
+/* hero */
+.hero{
+  position:relative;
+  border-radius:16px;
+  margin:20px 0;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;color:white;
+  background:linear-gradient(180deg, rgba(11,94,215,0.3), rgba(43,199,255,0.1)), 
+             url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1400&auto=format') center/cover no-repeat;
+  padding:80px 20px;
+}
+.hero h1{
+  position:relative;
+  z-index:1;
+  background:rgba(0,0,0,0.45);
+  padding:16px 24px;
+  border-radius:14px;
+  font-size:32px;
+}
+
+/* sections */
+section{padding:46px 0}
+h2{margin:0 0 18px}
+
+/* form */
+form{display:grid;gap:16px;background:var(--card);padding:24px;border-radius:var(--radius);box-shadow:var(--shadow)}
+input,textarea{width:100%;padding:12px;border:1px solid rgba(15,23,42,0.06);border-radius:8px;font-family:inherit}
+button{background:var(--accent);color:white;border:none;padding:12px;font-size:16px;border-radius:10px;cursor:pointer;font-weight:700;transition:var(--transition)}
+button:hover{background:#094bb0}
+
+/* message */
+.msg{padding:10px;margin-top:10px;border-radius:var(--radius);display:none}
+.msg.success{background:#d1fae5;color:#065f46}
+.msg.error{background:#fee2e2;color:#991b1b}
+
+/* iframe map */
+iframe{width:100%;height:360px;border:0;border-radius:var(--radius);margin-top:20px}
+
+/* footer */
+footer{padding:22px 0;border-top:1px solid rgba(15,23,42,0.04);text-align:center;color:var(--muted)}
+
+/* responsive */
+@media(max-width:900px){
+  .hero{padding:60px 20px}.hero h1{font-size:24px}
+}
+
+@media(max-width:600px){
+  nav a{
+    padding:4px 6px; /* أصغر بادينج للهاتف الصغير */
+    font-size:14px;  /* تصغير حجم الخط */
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">البنا للمقاولات</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="services.html">خدماتنا</a></li>
+        <li><a href="project.html">مشاريعنا</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html">تواصل</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>تواصل معنا</h1>
+</div>
+
+<main>
+  <section>
+    <div class="container">
+      <h2>أرسل لنا رسالة</h2>
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="الاسم الكامل" required>
+        <input type="tel" name="phone" placeholder="رقم الهاتف / واتساب" required>
+        <input type="email" name="email" placeholder="البريد الإلكتروني (اختياري)">
+        <textarea name="message" rows="5" placeholder="تفاصيل المشروع" required></textarea>
+        <button type="submit">إرسال</button>
+        <div class="msg" id="formMsg"></div>
+      </form>
+
+      <h2>موقعنا</h2>
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3623.5270633270473!2d46.67529631500274!3d24.71355168411986!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f038a58b49f5f%3A0x8e2b6f6aabf9d0c!2sRiyadh!5e0!3m2!1sar!2ssa!4v1700000000000"
+        allowfullscreen="" loading="lazy">
+      </iframe>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> البنا للمقاولات — جميع الحقوق محفوظة
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const form = document.getElementById('contactForm');
+const msg = document.getElementById('formMsg');
+
+form.addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  msg.style.display = "none";
+
+  const data = {
+    name: form.name.value,
+    phone: form.phone.value,
+    email: form.email.value,
+    message: form.message.value
+  };
+
+  try {
+    // يمكنك استبدال هذا الرابط بخدمة حقيقية للإرسال
+    const res = await fetch("https://script.google.com/macros/s/AKfycbyLCX9zFhgxANjB4dQAo6Cie9jLyCtp9XLfnpVMrZxjm7jkhNPn-NwC6sXr8t38VuiS/exec", {
+      method: "POST",
+      body: JSON.stringify(data),
+      headers: {"Content-Type":"application/json"}
+    });
+    const result = await res.json();
+    if(result.result === "success"){
+      msg.textContent = "تم إرسال رسالتك بنجاح ✅";
+      msg.className = "msg success";
+      msg.style.display = "block";
+      form.reset();
+    } else {
+      throw new Error("فشل الإرسال");
+    }
+  } catch(err){
+    msg.textContent = "حصل خطأ ❌ حاول مرة أخرى";
+    msg.className = "msg error";
+    msg.style.display = "block";
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>من نحن — البنا للمقاولات</title>
+  <meta name="description" content="شركة البنا للمقاولات — الجودة والاحترافية في البناء والتشطيبات." />
+  
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#f7f7f8;
+      --card:#ffffff;
+      --accent:#0b5ed7;
+      --muted:#6b7280;
+      --glass: rgba(255,255,255,0.75);
+      --radius:14px;
+      --shadow: 0 8px 24px rgba(13,17,25,0.08);
+      --transition: 300ms cubic-bezier(.2,.8,.2,1);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Cairo', system-ui, sans-serif;
+      background:var(--bg);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.6;
+    }
+    .container{max-width:1200px;margin:0 auto;padding:0 20px}
+
+    /* header */
+    header{
+      position:sticky;top:0;z-index:50;
+      backdrop-filter: blur(6px);
+      background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.6));
+      border-bottom:1px solid rgba(15,23,42,0.04);
+    }
+    .nav{
+      display:flex;align-items:center;justify-content:space-between;padding:14px 0;
+    }
+    .logo{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px}
+    .logo .mark{
+      width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#2bb8ff);
+      display:grid;place-items:center;color:white;font-weight:700;font-size:18px;box-shadow:var(--shadow);
+    }
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;align-items:center}
+    nav a{color:inherit;text-decoration:none;font-weight:600;padding:8px 10px;border-radius:8px;transition:var(--transition)}
+    nav a:hover{background:rgba(11,94,215,0.06);color:var(--accent)}
+    .cta{
+      background:var(--accent);color:white;padding:8px 14px;border-radius:10px;font-weight:700;box-shadow: 0 6px 18px rgba(11,94,215,0.18);
+    }
+    .mobile-toggle{display:none;background:transparent;border:0;font-size:22px}
+    @media (max-width:900px){
+      nav ul{display:none;position:absolute;right:20px;top:64px;background:var(--card);padding:12px;border-radius:12px;box-shadow:var(--shadow);flex-direction:column;min-width:180px}
+      .mobile-toggle{display:inline-block}
+      .nav{position:relative}
+    }
+
+    /* hero */
+    .hero{
+      position:relative;height:320px;background:
+        linear-gradient(180deg, rgba(11,94,215,0.12), rgba(43,199,255,0.06)),
+        url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1400&auto=format') center/cover no-repeat;
+      display:flex;align-items:center;justify-content:center;color:white;text-align:center;
+      border-radius:16px;margin:18px 0;
+    }
+    .hero h1{
+      background:rgba(0,0,0,0.45);padding:12px 20px;border-radius:12px;font-size:28px;
+    }
+
+    section{padding:46px 0}
+    h2{margin:0 0 18px;font-size:22px}
+    .lead{color:var(--muted);margin-bottom:14px}
+
+    /* grids */
+    .about-grid{display:grid;grid-template-columns:1fr 460px;gap:32px;align-items:center}
+    .about-grid img{width:100%;border-radius:16px;box-shadow:var(--shadow)}
+    @media(max-width:900px){.about-grid{grid-template-columns:1fr}}
+
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:16px;box-shadow:var(--shadow);transition: transform var(--transition), box-shadow var(--transition);}
+    .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(2,6,23,0.08)}
+
+    .values{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+    .value{background:var(--card);padding:16px;border-radius:12px;box-shadow:var(--shadow)}
+
+    .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;text-align:center}
+    .member img{width:120px;height:120px;border-radius:50%;object-fit:cover;box-shadow:var(--shadow)}
+
+    .btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:white;font-weight:700;text-decoration:none}
+
+    footer{padding:22px 0;background:transparent;border-top:1px solid rgba(15,23,42,0.04);text-align:center;color:var(--muted)}
+
+    /* simple reveal animation */
+    .reveal{opacity:0;transform:translateY(14px);transition:opacity 600ms ease, transform 600ms ease}
+    .reveal.in{opacity:1;transform:none}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div style="display:flex;align-items:center;gap:14px">
+      <div class="logo">
+        <div class="mark">ب</div>
+        <div>
+          <div style="font-size:14px;color:var(--muted)">شركة</div>
+          <div>البنا للمقاولات</div>
+        </div>
+      </div>
+    </div>
+    <nav>
+      <button class="mobile-toggle" id="mobileToggle" aria-expanded="false">☰</button>
+      <ul id="navList" role="list">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="services.html">خدماتنا</a></li>
+        <li><a href="index.html#projects">مشاريعنا</a></li>
+        <li><a href="about.html" class="cta">من نحن</a></li>
+        <li><a href="contact.html">تواصل</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container hero reveal" aria-hidden="true">
+    <h1>من نحن</h1>
+  </div>
+
+  <!-- نبذة عن الشركة -->
+  <section class="reveal">
+    <div class="container about-grid">
+      <div>
+        <h2>شركة البنا للمقاولات</h2>
+        <p class="lead">
+          منذ تأسيسنا ونحن نعمل على تقديم حلول إنشائية متكاملة تجمع بين الجودة والسرعة والدقة. 
+          نفخر بتنفيذ مئات المشاريع في مختلف القطاعات (السكنية، التجارية، الصناعية) مع التزام كامل بمعايير الأمان والجودة العالمية.
+        </p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1000&auto=format" alt="عن الشركة">
+    </div>
+  </section>
+
+  <!-- الرؤية والرسالة -->
+  <section class="reveal">
+    <div class="container cards">
+      <div class="card">
+        <h3>رؤيتنا</h3>
+        <p>أن نكون من رواد قطاع المقاولات في المنطقة بتقديم مشاريع رائدة تلبي تطلعات عملائنا.</p>
+      </div>
+      <div class="card">
+        <h3>رسالتنا</h3>
+        <p>بناء شراكات طويلة الأمد مع عملائنا عبر تقديم خدمات بجودة عالية واحترافية.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- القيم -->
+  <section class="reveal">
+    <div class="container">
+      <h2>قيمنا</h2>
+      <div class="values">
+        <div class="value"><strong>النزاهة</strong><br>الشفافية والصدق في جميع تعاملاتنا.</div>
+        <div class="value"><strong>الابتكار</strong><br>استخدام أحدث التقنيات والأساليب.</div>
+        <div class="value"><strong>التميز</strong><br>الجودة في التنفيذ والالتزام بالمواعيد.</div>
+        <div class="value"><strong>العمل الجماعي</strong><br>روح الفريق أساس نجاحنا.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- الفريق -->
+  <section class="reveal">
+    <div class="container">
+      <h2>فريق العمل</h2>
+      <div class="team">
+        <div class="member">
+          <img src="" alt="">
+          <h4>م. عبدالفتاح البنا</h4>
+          <p>المدير العام</p>
+         </div>
+         <!-- <div class="member">
+          <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="مهندس">
+          <h4>م. خالد حسن</h4>
+          <p>مدير المشاريع</p>
+        </div>
+        <div class="member">
+          <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="مهندسة">
+          <h4>م. سارة علي</h4>
+          <p>مهندسة تصميم</p> 
+        </div>  -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="reveal">
+    <div class="container center">
+      <a href="contact.html" class="btn">تواصل معنا الآن</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <strong>البنا للمقاولات</strong><br>
+    <span class="muted">حقوق النشر © <span id="year"></span> — جميع الحقوق محفوظة</span>
+  </div>
+</footer>
+
+<script>
+  // set year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // mobile nav toggle
+  const mobileToggle = document.getElementById('mobileToggle');
+  const navList = document.getElementById('navList');
+  mobileToggle.addEventListener('click', () => {
+    const shown = navList.style.display === 'flex';
+    navList.style.display = shown ? 'none' : 'flex';
+    mobileToggle.setAttribute('aria-expanded', !shown);
+  });
+
+  // reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('in');
+    });
+  }, {threshold: 0.12});
+  document.querySelectorAll('.reveal').forEach(n => io.observe(n));
+
+  // close nav on resize
+  window.addEventListener('resize', ()=> {
+    if (window.innerWidth > 900) navList.style.display = 'flex';
+    else navList.style.display = 'none';
+  });
+</script>
+</body>
+</html>

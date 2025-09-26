@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>خدماتنا — البنا للمقاولات</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f7f8;
+  --card:#fff;
+  --accent:#0b5ed7;
+  --muted:#6b7280;
+  --radius:12px;
+  --shadow:0 8px 24px rgba(13,17,25,0.08);
+  --transition:300ms cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Cairo',sans-serif;background:var(--bg);color:#0f172a;line-height:1.6}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(6px);border-bottom:1px solid rgba(15,23,42,0.04)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{font-weight:700;font-size:20px}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:inherit;font-weight:600;padding:8px 10px;border-radius:8px;transition:var(--transition)}
+nav a:hover{background:rgba(11,94,215,0.08);color:var(--accent)}
+
+/* hero */
+.hero{
+  position:relative;
+  border-radius:16px;
+  margin:20px 0;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;color:white;
+  background:linear-gradient(180deg, rgba(11,94,215,0.3), rgba(43,199,255,0.1)), 
+             url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1400&auto=format') center/cover no-repeat;
+  padding:80px 20px;
+}
+.hero h1{
+  position:relative;
+  z-index:1;
+  background:rgba(0,0,0,0.45);
+  padding:16px 24px;
+  border-radius:14px;
+  font-size:32px;
+}
+
+/* sections */
+section{padding:46px 0}
+h2{margin:0 0 18px}
+
+/* services */
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.service{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:var(--transition)}
+.service:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(0,0,0,.15)}
+.service img{width:100%;height:160px;object-fit:cover}
+.service-body{padding:16px}
+.service-body h3{margin:0 0 8px}
+.service-body p{color:var(--muted);font-size:15px}
+
+/* features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+.feature{background:var(--card);padding:16px;border-radius:var(--radius);box-shadow:0 4px 12px rgba(0,0,0,.05)}
+
+/* CTA button */
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 20px;border-radius:14px;text-decoration:none;font-weight:700;transition:var(--transition)}
+.btn:hover{background:#094bb0}
+
+/* footer */
+footer{padding:22px 0;border-top:1px solid rgba(15,23,42,0.04);text-align:center;color:var(--muted)}
+
+/* responsive */
+@media(max-width:900px){.hero{padding:60px 20px}.hero h1{font-size:24px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="logo">البنا للمقاولات</div>
+    <nav>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="services.html">خدماتنا</a></li>
+        <li><a href="project.html">مشاريعنا</a></li>
+        <li><a href="contact.html">تواصل</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>خدماتنا</h1>
+</div>
+
+<main>
+  <section>
+    <div class="container">
+      <h2>مجالات عملنا</h2>
+      <div class="services-grid">
+        <div class="service">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1400&auto=format" alt="مقاولات عامة">
+          <div class="service-body">
+            <h3>المقاولات العامة</h3>
+            <p>إدارة وتنفيذ مشاريع الإنشاءات السكنية والتجارية من البداية وحتى التسليم.</p>
+          </div>
+        </div>
+        <div class="service">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1400&auto=format" alt="تشطيبات">
+          <div class="service-body">
+            <h3>التشطيبات</h3>
+            <p>تشطيبات داخلية وخارجية بتصاميم عصرية وجودة عالية تناسب كل الأذواق.</p>
+          </div>
+        </div>
+        <div class="service">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1400&auto=format" alt="تصميم معماري">
+          <div class="service-body">
+            <h3>التصميم المعماري</h3>
+            <p>ابتكار تصميمات تلائم متطلبات العميل وتحقق التوازن بين الجمال والوظيفة.</p>
+          </div>
+        </div>
+        <div class="service">
+          <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?q=80&w=1400&auto=format" alt="ترميمات">
+          <div class="service-body">
+            <h3>الترميمات</h3>
+            <p>إعادة تأهيل المباني القديمة وتحويلها إلى منشآت حديثة وآمنة.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#eef3f9">
+    <div class="container">
+      <h2>لماذا تختار البنا؟</h2>
+      <div class="features">
+        <div class="feature"><strong>جودة التنفيذ</strong><br>نلتزم بأعلى معايير الجودة.</div>
+        <div class="feature"><strong>الالتزام بالمواعيد</strong><br>نسلم مشاريعنا في الوقت المحدد.</div>
+        <div class="feature"><strong>أسعار منافسة</strong><br>خدمات عالية الجودة بأفضل الأسعار.</div>
+        <div class="feature"><strong>فريق محترف</strong><br>مهندسون وفنيون بخبرة طويلة.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container" style="text-align:center">
+      <a href="contact.html" class="btn">تواصل معنا لطلب الخدمة</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    © <span id="year"></span> البنا للمقاولات — جميع الحقوق محفوظة
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
